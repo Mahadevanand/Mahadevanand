@@ -1,16 +1,78 @@
-## Hi there 👋
+👋 Hi, I'm Mahadevanand
 
-<!--
-**Mahadevanand/Mahadevanand** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🐍 Python Developer | 📚 Learning DSA & AI | 🚀 Building Projects
 
-Here are some ideas to get you started:
+I'm a student and aspiring software developer currently focused on improving my programming skills and building practical projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔭 Currently working on Python projects
+- 🌱 Currently learning Data Structures & Algorithms
+- 🤖 Interested in Artificial Intelligence
+- 💻 Practicing problem-solving and programming
+- 🚀 Building projects to improve my development skills
+
+---
+
+🛠️ Skills
+
+Programming Languages
+
+- 🐍 Python
+- 💻 C
+
+Currently Learning
+
+- 📊 Data Structures & Algorithms
+- 🤖 Artificial Intelligence
+- 🗄️ SQL & DBMS
+- 🖥️ Operating Systems
+
+Tools
+
+- Git & GitHub
+- VS Code
+
+---
+
+🚀 My Projects
+
+Project| Description
+☕ Coffee Machine| A Python-based coffee machine simulation
+🎓 Student Grade Calculator| Calculates student grades based on marks
+🎯 Guess The Number| A Python number guessing game
+🎮 Hangman Game| A word-guessing game built with Python
+🔐 Caesar Cipher| A Python encryption and decryption project
+🛠️ Create Projects| Collection of Python practice projects
+
+---
+
+📈 My Learning Journey
+
+I'm continuously learning and improving my programming skills by:
+
+- Building Python projects
+- Learning DSA step by step
+- Practicing problem solving
+- Exploring AI and new technologies
+- Uploading my projects to GitHub
+
+---
+
+🎯 Goals
+
+- ✅ Improve Python skills
+- 📚 Become strong in DSA
+- 🤖 Learn AI and Machine Learning
+- 💻 Build real-world projects
+- 🚀 Become a better software developer
+
+---
+
+🤝 Connect With Me
+
+Feel free to explore my repositories and follow my learning journey.
+
+⭐ If you find my projects useful, consider giving them a star!
+
+---
+
+💡 "Keep learning. Keep building. Keep improving."
